@@ -1,0 +1,4 @@
+logged_at,feeding_type,left_minutes,right_minutes,ounces,milk_type,notes
+2025-03-01 08:00:00,breast,8,6,,,
+2025-03-01 12:00:00,bottle,,,3.5,breast_milk,
+2025-03-01 15:30:00,bottle,,,2.5,formula,gassy after
